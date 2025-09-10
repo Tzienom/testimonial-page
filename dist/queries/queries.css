@@ -1,0 +1,52 @@
+/* Mobile display */
+@media screen and (max-width: 767px) {
+  body {
+    grid-template-rows: auto auto;
+    align-items: stretch;
+  }
+
+  .container {
+    padding: 2em 1em;
+  }
+
+  #main-container .container {
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  #about-reviewers {
+    max-width: 100%;
+    align-self: center;
+  }
+
+  .testimonial-card .flex {
+    flex-wrap: wrap;
+  }
+}
+
+/* Tablet display */
+@media (min-width: 768px) and (max-width: 1124px) {
+  body {
+    align-items: start;
+  }
+
+  .container {
+    padding: 3em 2em;
+  }
+
+  #main-container .container {
+    flex-direction: column;
+  }
+
+  #about-reviewers {
+    max-width: 100%;
+    align-self: flex-start;
+  }
+
+  #testimonials {
+    flex-grow: 1;
+    width: 550px;
+    margin: 2rem auto;
+  }
+}

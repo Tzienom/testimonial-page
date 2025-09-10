@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Reviewers platform - Access guidelines, checklists, and tools for thorough academic paper and manuscript review processes."
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <!-- CRITICAL CSS ONLY - Above the fold content -->
+    <style>
+      :root {
+        --orange: #f5c044;
+        --green: #4ca154;
+        --black: #18181b;
+        --dark-gray: #52525a;
+        --light-gray: #d4d4d8;
+        --off-white: #fafaf9;
+        --white: #ffffff;
+        --shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.05);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      /* REGULAR */
+      @font-face {
+        font-family: "Sora";
+        src: local("Sora"), url("fonts/Sora-Regular.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+      }
+
+      /* MEDIUM */
+      @font-face {
+        font-family: "Sora";
+        src: local("Sora"), url("fonts/Sora-Medium.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+      }
+
+      /* SEMI-BOLD */
+      @font-face {
+        font-family: "Sora";
+        src: local("Sora"), url("fonts/Sora-SemiBold.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+      }
+
+      /* BOLD */
+      @font-face {
+        font-family: "Sora";
+        src: local("Sora"), url("fonts/Sora-Bold.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+      }
+
+      body {
+        font-family: "Sora", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans",
+          "Helvetica Neue", sans-serif;
+        line-height: 1.6;
+        color: var(--dark-gray);
+        background-color: var(--off-white);
+        min-height: 100vh;
+
+        display: grid;
+        grid-template-rows: 1fr auto;
+        align-items: center;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2em;
+      }
+
+      .list {
+        list-style-type: none;
+        list-style-image: url("./resources/Done_ring_round_fill.svg");
+        font-size: 0.875rem;
+        min-height: 60px;
+        margin-left: 1.8rem;
+      }
+
+      /* MAIN */
+      #main-container .container {
+        display: flex;
+        justify-content: space-between;
+        column-gap: 2rem;
+      }
+
+      #about-reviewers {
+        max-width: 550px;
+        align-self: flex-end;
+      }
+
+      .title {
+        font-size: clamp(2rem, 5vw, 2.25rem);
+      }
+
+      .about-reviewers-text {
+        font-size: 1.25rem;
+      }
+
+      #testimonials {
+        flex-grow: 1;
+      }
+
+      .card-1 {
+        justify-self: flex-end;
+      }
+
+      .card-2 {
+        justify-self: flex-start;
+      }
+
+      .testimonial-card {
+        max-width: 400px;
+      }
+
+      .testimonial-para {
+        font-size: 1rem;
+      }
+
+      .author-info {
+        font-size: 0.625rem;
+        text-align: center;
+      }
+    </style>
+
+    <!-- Preload critical stylesheet -->
+    <link
+      rel="preload"
+      href="./styles/styles.css"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="./styles/styles.css" />
+    </noscript>
+
+    <!-- Load custom font asynchronously -->
+    <link rel="stylesheet" href="./queries/queries.css" />
+
+    <title>Testimonial Page | devChallenges.io</title>
+  </head>
+  <body>
+    <main id="main-container">
+      <div class="container">
+        <section id="about-reviewers">
+          <span id="logo" role="img" aria-label="Reviewers Logo">⭐️</span>
+          <h1 class="title">Reviewers</h1>
+          <p class="about-reviewers-text para">
+            Reviewers is where people can access guidelines, checklists, and
+            other tools to assist them in reviewing papers or manuscripts. It
+            provides a structured approach to ensure that the review process is
+            thorough, efficient, and consistent.
+          </p>
+
+          <ul class="list">
+            <li class="list-item">Checklist to Review an Academic Paper</li>
+            <li class="list-item">Peer Review Checklist</li>
+            <li class="list-item">
+              Checklist for Editors, Reviewers, and Authors of SPIE Journals
+            </li>
+          </ul>
+        </section>
+
+        <section id="testimonials">
+          <article class="testimonial-card card-1">
+            <div class="flex">
+              <img
+                src="./resources/google-webp.webp"
+                alt="Google Logo"
+                class="company-logo"
+                width="87"
+                height="29"
+                loading="lazy"
+              />
+
+              <div class="ratings">
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill_gray.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <span class="testifier">Samantha Lee</span>
+            <p class="testimonial-para">
+              The checklist ensures that the review process is thorough
+            </p>
+          </article>
+
+          <article class="testimonial-card card-2">
+            <div class="flex">
+              <img
+                src="./resources/meta-webp.webp"
+                alt="Meta Logo"
+                class="company-logo"
+                height="32"
+                width="84"
+                loading="lazy"
+              />
+
+              <div class="ratings">
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+                <img
+                  src="./resources/Star_fill.svg"
+                  alt="Rating"
+                  class="rate-star"
+                  width="24"
+                  height="24"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <span class="testifier">Rachel Patel</span>
+            <p class="testimonial-para">
+              I highly recommend the Writecream Business Description
+            </p>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="author-info">
+      Coded by
+      <a
+        href="https://x.com/_tzienom"
+        target="_blank"
+        aria-label="Developer portfolio"
+        >Tzienom</a
+      >
+      | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </footer>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@name": "Reviewers",
+        "description": "Access guidelines, checklists, and tools for thorough academic paper and manuscript review processes"
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+/* MAIN */
+#logo {
+  background-color: var(--orange);
+  padding: 0.8em;
+  border-radius: 50px;
+  box-shadow: var(--shadow);
+}
+
+.title {
+  margin: 1.5rem 0 0.5rem;
+  color: var(--black);
+}
+
+.list {
+  margin-top: 2rem;
+}
+
+.list-item {
+  position: relative;
+  left: -2rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.list-item + .list-item {
+  margin-top: 1rem;
+}
+
+.list-item::before {
+  content: "";
+  width: 25px;
+  height: 25px;
+  background-image: url("../resources/Done_ring_round_fill.svg");
+  background-size: contain;
+  flex-shrink: 0;
+  margin-top: -0.1rem;
+}
+
+.testimonial-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 2em;
+  box-shadow: var(--shadow);
+}
+
+.testimonial-card + .testimonial-card {
+  margin-top: 2rem;
+}
+
+.testimonial-card .flex {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.testifier {
+  color: var(--black);
+  font-weight: 600;
+  display: block;
+  margin: 1rem 0 0.5rem;
+}
+
+.testimonial-para {
+  max-width: 280px;
+}
+
+/* FOOTER */
+.author-info {
+  margin-top: 16px;
+  color: rgb(55, 65, 81);
+}
+
+.author-info a {
+  text-decoration: none;
+  color: var(--green);
+  font-weight: 600;
+}
